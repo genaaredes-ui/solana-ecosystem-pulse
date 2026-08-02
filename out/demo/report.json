@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T15:45:53Z",
+  "rpc_url": "demo://offline",
+  "metrics": {
+    "network_health": "ok",
+    "slot": 250000000,
+    "block_time_unix": 1780000000,
+    "epoch": {
+      "epoch": 700,
+      "slot_index": 100000,
+      "slots_in_epoch": 432000,
+      "absolute_slot": 250000000,
+      "progress_pct": 23.15
+    },
+    "performance": {
+      "latest_tps": 2900.0,
+      "median_tps": 2750.0,
+      "p95_tps": 3400.0,
+      "latest_slot_time_seconds": 0.41,
+      "median_slot_time_seconds": 0.4,
+      "sample_count": 3,
+      "history": [
+        {
+          "slot": 249999600,
+          "tps": 2600.0,
+          "slot_time_seconds": 0.4,
+          "transactions": 1040,
+          "sample_period_seconds": 0.4
+        },
+        {
+          "slot": 249999800,
+          "tps": 2750.0,
+          "slot_time_seconds": 0.4,
+          "transactions": 1100,
+          "sample_period_seconds": 0.4
+        },
+        {
+          "slot": 250000000,
+          "tps": 2900.0,
+          "slot_time_seconds": 0.41,
+          "transactions": 1189,
+          "sample_period_seconds": 0.41
+        }
+      ]
+    },
+    "validators": {
+      "active_count": 1400,
+      "delinquent_count": 12,
+      "delinquent_ratio": 0.0085,
+      "active_stake_lamports": 350000000000000000,
+      "top_10_active_stake_share": 0.23,
+      "top_validators": []
+    },
+    "supply": {
+      "total_sol": 600000000,
+      "circulating_sol": 500000000,
+      "non_circulating_sol": 100000000,
+      "usdc_supply": "750000000000000",
+      "usdc_decimals": 6
+    },
+    "market": {
+      "sol_price_usd": 165.2,
+      "sol_24h_change_pct": 2.4,
+      "solana_tvl_usd": 8500000000,
+      "dex_volume_24h_usd": 1200000000,
+      "stablecoin_supply_usd": 4500000000,
+      "sources": {}
+    },
+    "daily_active_addresses": null
+  },
+  "anomalies": [],
+  "sources": {
+    "solana_rpc": {
+      "ok": true,
+      "url": "demo://offline",
+      "errors": {}
+    }
+  },
+  "coverage_notes": [
+    "Offline demo data; run pulse.py without --demo for live data."
+  ]
+}

@@ -1,0 +1,10 @@
+[project]
+name = "solana-ecosystem-pulse"
+version = "0.1.0"
+description = "API-key-free Solana ecosystem health report and dark interactive dashboard"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
